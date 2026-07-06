@@ -40,3 +40,7 @@ Thumbs.db
 # IDE
 *.suo
 *.user
+
+# GitHub CLI portable
+gh-cli/
+gh.msi
